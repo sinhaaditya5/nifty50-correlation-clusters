@@ -1,0 +1,16 @@
+sector_short,n_stocks,avg_corr_within_raw,avg_corr_within_market_neutral,avg_corr_to_other_sectors_market_neutral,n_clusters_spanned,clusters
+Financials,12,0.410116,0.0495882,-0.0262022,5,"C14 · Bajaj Finance pair, C15 · Private banks, C4 · Life insurers, C7 · Domestic cyclicals (loose), C8 · High-growth consumer + BSE"
+Auto,5,0.499389,0.242718,-0.00282945,2,"C13 · Autos, C7 · Domestic cyclicals (loose)"
+Healthcare,5,0.309336,0.201915,0.00810076,2,"C10 · Pharma, C9 · Hospitals"
+FMCG,4,0.396323,0.27456,-0.0202581,2,"C11 · Consumer staples, C12 · Mixed defensives (loose)"
+IT,4,0.716604,0.658453,-0.096184,1,C1 · IT services
+Metals,4,0.525897,0.309849,0.0207964,2,"C3 · Metals, C6 · Adani group"
+Oil & Gas,3,0.341326,0.243525,-0.00783874,1,C2 · Energy & power
+Cons. Durables,2,0.3331,0.0740091,0.00996928,2,"C11 · Consumer staples, C12 · Mixed defensives (loose)"
+Cons. Services,2,0.338018,0.135761,0.0113029,1,C8 · High-growth consumer + BSE
+Constr. Materials,2,0.650626,0.377046,0.0203442,1,C5 · Cement
+Power,2,0.594705,0.486029,0.0247429,1,C2 · Energy & power
+Services,2,0.43214,0.126493,0.0241248,2,"C6 · Adani group, C7 · Domestic cyclicals (loose)"
+Capital Goods,1,,,0.0455707,1,C7 · Domestic cyclicals (loose)
+Construction,1,,,0.00271917,1,C7 · Domestic cyclicals (loose)
+Telecom,1,,,-0.0375255,1,C12 · Mixed defensives (loose)

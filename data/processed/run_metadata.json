@@ -1,0 +1,18 @@
+{
+  "run_date": "2026-12-04",
+  "window": [
+    "2024-12-05",
+    "2026-12-04"
+  ],
+  "source": "NSE Bhavcopy MCP (https://mcp.nseindia.in/bhavcopy/cm/mcp); constituents: NSE ind_nifty50list.csv",
+  "primary_model": {
+    "matrix": "Market-neutral",
+    "method": "ward",
+    "k": 15
+  },
+  "permutations": 10000,
+  "bootstrap": {
+    "reps": 300,
+    "block_len": 20
+  }
+}

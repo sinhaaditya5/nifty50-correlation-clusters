@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# raw MCP responses (re-creatable with: python src/nifty50_correlation.py --refresh)
+data/raw_cache/
+# social-media drafts
+linkedin_post.md
+linkedin_assets/
